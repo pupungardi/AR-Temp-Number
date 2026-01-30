@@ -1,0 +1,5 @@
+{
+  "name": "AR Temp Number",
+  "description": "An application to instantly generate disposable numbers for verification, providing a secure and anonymous way to receive messages without needing a SIM card.",
+  "requestFramePermissions": []
+}
